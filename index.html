@@ -24,6 +24,8 @@
     .item {
       display: flex;
       justify-content: space-between;
+      align-items: center;
+      gap: 12px;
       border: 1px solid #000;
       border-radius: 8px;
       padding: 10px;
@@ -48,6 +50,7 @@
       margin: 5px 0;
       border: 1px solid #000;
       border-radius: 4px;
+      box-sizing: border-box;
     }
     .social {
       text-align: center;
@@ -58,11 +61,6 @@
       color: green;
       font-size: 20px;
       text-decoration: none;
-    }
-
-    .item {
-      align-items: center;
-      gap: 12px;
     }
     .item-info {
       display: flex;
@@ -88,7 +86,6 @@
       }
       .item-info { gap: 8px; }
     }
-
     .footer {
       text-align: center;
       margin-top: 40px;
@@ -127,57 +124,57 @@
   <script>
     const products = {
       "قهوه های گرم": [
-        ["اسپرسو سینگل", 50, "images/espresso-single.jpg"],
-        ["اسپرسو دوبل", 70, "images/espresso-double.jpg"],
-        ["کاپوچینو", 80, "images/cappuccino.jpg"],
-        ["لاته", 80, "images/latte.jpg"],
-        ["آمریکانو", 70, "images/americano.jpg"],
-        ["ماکیاتو", 70, "images/macchiato.jpg"],
-        ["لانگو", 70, "images/lungo.jpg"],
-        ["هسته خرما", 60, "images/date-seed-coffee.jpg"],
-        ["هات چاکلیت مخصوص نجوم", 80, "images/hot-chocolate.jpg"],
+        ["اسپرسو سینگل", 50, "espresso coffee cup"],
+        ["اسپرسو دوبل", 70, "double espresso coffee"],
+        ["کاپوچینو", 80, "cappuccino latte art"],
+        ["لاته", 80, "cafe latte coffee"],
+        ["آمریکانو", 70, "americano black coffee"],
+        ["ماکیاتو", 70, "espresso macchiato"],
+        ["لانگو", 70, "lungo black coffee"],
+        ["هسته خرما", 60, "arabic coffee dates"],
+        ["هات چاکلیت مخصوص نجوم", 80, "hot chocolate drink"],
       ],
       "دمنوش ها": [
-        ["چای مخصوص نجوم", 80, "images/special-tea.jpg"],
-        ["دمنوش آرام بخش", 60, "images/relaxing-tea.jpg"],
-        ["دمنوش زعفران و گل محمدی", 60, "images/saffron-rose-tea.jpg"],
-        ["دمنوش به لیمو", 60, "images/lemon-verbena-tea.jpg"],
-        ["دمنوش موهیتو", 60, "images/mint-tea.jpg"],
-        ["دمنوش بهارنارنج", 60, "images/orange-blossom-tea.jpg"],
-        ["دمنوش گل گاو زبان", 60, "images/borage-tea.jpg"],
-        ["دمنوش مخصوص نجوم", 120, "images/nojom-tea.jpg"],
-        ["چای کراک", 100, "images/karak-tea.jpg"],
-        ["چای ماسالا", 70, "images/masala-tea.jpg"],
+        ["چای مخصوص نجوم", 80, "persian black tea glass"],
+        ["دمنوش آرام بخش", 60, "chamomile herbal tea"],
+        ["دمنوش زعفران و گل محمدی", 60, "saffron rose tea"],
+        ["دمنوش به لیمو", 60, "lemon verbena tea"],
+        ["دمنوش موهیتو", 60, "fresh mint tea"],
+        ["دمنوش بهارنارنج", 60, "orange blossom tea"],
+        ["دمنوش گل گاو زبان", 60, "purple herbal tea"],
+        ["دمنوش مخصوص نجوم", 120, "herbal tea pot"],
+        ["چای کراک", 100, "karak chai milk tea"],
+        ["چای ماسالا", 70, "masala chai tea"],
       ],
       "نوشیدنی های سرد قهوه‌ای": [
-        ["آفوگاتو", 100, "images/affogato.jpg"],
-        ["آیس آمریکانو", 70, "images/iced-americano.jpg"],
-        ["آیس لاته", 70, "images/iced-latte.jpg"],
-        ["آیس کاپوچینو", 70, "images/iced-cappuccino.jpg"],
-        ["آیس موکا", 100, "images/iced-mocha.jpg"],
-        ["فراپه یونانی", 100, "images/greek-frappe.jpg"],
+        ["آفوگاتو", 100, "affogato espresso ice cream"],
+        ["آیس آمریکانو", 70, "iced americano coffee"],
+        ["آیس لاته", 70, "iced latte coffee"],
+        ["آیس کاپوچینو", 70, "iced cappuccino coffee"],
+        ["آیس موکا", 100, "iced mocha coffee"],
+        ["فراپه یونانی", 100, "greek frappe iced coffee"],
       ],
       "آبمیوه‌های فصلی": [
-        ["آب هندوانه", 40, "images/watermelon.jpg"],
-        ["آب طالبی", 60, "images/cantaloupe.jpg"],
-        ["آب لیمو تازه", 60, "images/fresh-lemon.jpg"],
-        ["موهیتو", 60, "images/mojito.jpg"],
-        ["میکس مخصوص نجوم", 80, "images/nojom-mix.jpg"],
-        ["آب سیب", 60, "images/apple-juice.jpg"],
-        ["آب شاه توت", 60, "images/blackberry-juice.jpg"],
-        ["آب پرتغال", 60, "images/orange-juice.jpg"],
-        ["آب انبه", 60, "images/mango-juice.jpg"],
-        ["شیرموز", 60, "images/banana-milk.jpg"],
+        ["آب هندوانه", 40, "watermelon juice glass"],
+        ["آب طالبی", 60, "cantaloupe melon juice"],
+        ["آب لیمو تازه", 60, "fresh lemonade glass"],
+        ["موهیتو", 60, "virgin mojito drink"],
+        ["میکس مخصوص نجوم", 80, "tropical fruit juice"],
+        ["آب سیب", 60, "apple juice glass"],
+        ["آب شاه توت", 60, "blackberry juice"],
+        ["آب پرتغال", 60, "orange juice glass"],
+        ["آب انبه", 60, "mango juice glass"],
+        ["شیرموز", 60, "banana milkshake"],
       ],
       "شیک‌ها": [
-        ["شیک شکلات", 100, "images/chocolate-shake.jpg"],
-        ["شیک توت فرنگی", 100, "images/strawberry-shake.jpg"],
-        ["شیک بلوبری", 100, "images/blueberry-shake.jpg"],
-        ["شیک موز", 100, "images/banana-shake.jpg"],
-        ["شیک زعفران", 100, "images/saffron-shake.jpg"],
-        ["شیک وانیل", 100, "images/vanilla-shake.jpg"],
-        ["شیک فندوق", 100, "images/hazelnut-shake.jpg"],
-        ["شیک مخصوص نجوم", 120, "images/nojom-shake.jpg"],
+        ["شیک شکلات", 100, "chocolate milkshake"],
+        ["شیک توت فرنگی", 100, "strawberry milkshake"],
+        ["شیک بلوبری", 100, "blueberry milkshake"],
+        ["شیک موز", 100, "banana smoothie shake"],
+        ["شیک زعفران", 100, "saffron milkshake"],
+        ["شیک وانیل", 100, "vanilla milkshake"],
+        ["شیک فندوق", 100, "hazelnut milkshake"],
+        ["شیک مخصوص نجوم", 120, "luxury milkshake cream"],
       ]
     };
 
@@ -209,12 +206,15 @@
         const h2 = document.createElement("h2");
         h2.textContent = section;
         div.appendChild(h2);
-        products[section].forEach(([name, price, image]) => {
+        products[section].forEach(([name, price, query]) => {
+          // استفاده از موتور جستجوی تصویر بینگ برای دریافت مستقیم و سریع عکس واقعی بدون محدودیت
+          const bingImageUrl = `https://tse2.mm.bing.net/th?q=${encodeURIComponent(query)}&w=200&h=200&c=7&rs=1&p=0`;
+          
           const item = document.createElement("div");
           item.className = "item";
           item.innerHTML = `
             <div class="item-info">
-              <img class="product-image" src="${image}" alt="${name}" loading="lazy">
+              <img class="product-image" src="${bingImageUrl}" alt="${name}" loading="lazy">
               <span>${name} - ${price} افغانی</span>
             </div>
             <button onclick="addToCart('${name}', ${price})">افزودن به لیست خرید</button>
